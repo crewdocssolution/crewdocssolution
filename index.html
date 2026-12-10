@@ -30,12 +30,9 @@
         [x-cloak] { display: none !important; }
     </style>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GWEBTKYRP"></script>
+<script src="./consent.js"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-4GWEBTKYRP');
+
   document.addEventListener('click', function(event) {
     const link = event.target.closest('a[href]');
     if (!link || typeof gtag !== 'function') return;
@@ -160,7 +157,7 @@
         <div class="max-w-5xl mx-auto text-center relative z-10 space-y-8 px-2 sm:px-6">
             <div class="inline-flex items-center space-x-2 bg-[#310c14] border border-[#5a1c29] px-4 py-1.5 rounded-full text-xs sm:text-sm text-[#9eb598] font-medium tracking-wide shadow-md">
                 <span class="w-2 h-2 rounded-full bg-[#8da388] animate-pulse"></span>
-                <span>Официальное оформление для моряков Украины и ЕС</span>
+                <span>Сопровождение моряков Украины и ЕС</span>
             </div>
 
             <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight text-white max-w-4xl mx-auto">
@@ -171,7 +168,7 @@
             </h1>
 
             <p class="text-base sm:text-lg md:text-xl text-gray-300 max-w-3xl mx-auto font-light leading-relaxed">
-                Сложные квесты с бюрократией берем на себя. Полный комплекс услуг для моряков <span class="text-white font-medium">«под ключ»</span>: от легитимных сертификатов до содействия в контракте.
+                Помогаем разобраться в требованиях, подготовить документы и организовать следующие шаги. <span class="text-white font-medium">Персональное сопровождение</span> — от подготовки к тестам до консультаций по морской карьере.
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
@@ -187,11 +184,11 @@
             <div class="pt-8 grid grid-cols-2 md:grid-cols-3 gap-4 max-w-3xl mx-auto text-xs sm:text-sm text-gray-400">
                 <div class="flex items-center justify-center space-x-2 bg-[#2a0b12]/60 p-3 rounded-lg border border-[#3f151f]">
                     <i data-lucide="shield-check" class="w-5 h-5 text-[#8da388]"></i>
-                    <span>100% Легитимность</span>
+                    <span>Прозрачный процесс</span>
                 </div>
                 <div class="flex items-center justify-center space-x-2 bg-[#2a0b12]/60 p-3 rounded-lg border border-[#3f151f]">
                     <i data-lucide="clock" class="w-5 h-5 text-[#8da388]"></i>
-                    <span>Быстрое оформление</span>
+                    <span>Понятные сроки</span>
                 </div>
                 <div class="flex items-center justify-center space-x-2 bg-[#2a0b12]/60 p-3 rounded-lg border border-[#3f151f] col-span-2 md:col-span-1">
                     <i data-lucide="user-check" class="w-5 h-5 text-[#8da388]"></i>
@@ -213,9 +210,9 @@
                     <div class="w-12 h-12 rounded-xl bg-[#4d614a]/20 border border-[#8da388]/30 flex items-center justify-center">
                         <i data-lucide="shield-check" class="w-6 h-6 text-[#9eb598]"></i>
                     </div>
-                    <h3 class="text-lg sm:text-xl font-bold text-white">100% Легитимность</h3>
+                    <h3 class="text-lg sm:text-xl font-bold text-white">Прозрачный процесс</h3>
                     <p class="text-gray-300 text-sm leading-relaxed">
-                        Полная прозрачность. Все документы регистрируются через официальный <strong>Государственный реестр документов моряков Украины</strong> и систему <strong>MORAD</strong>.
+                        Объясняем, кто выдаёт нужный документ, какие требования действуют и как проверить его подлинность. Для украинских документов используем доступные официальные сервисы проверки, когда они применимы.
                     </p>
                 </div>
 
@@ -269,19 +266,19 @@
                 <div x-show="activeTab === 'docs'" class="space-y-6">
                     <h3 class="text-xl font-bold text-white flex items-center gap-3"><i data-lucide="file-text" class="text-[#9eb598]"></i> Документы и Дипломирование</h3>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Пакеты легитимных сертификатов через тренинг-центры.</span></div>
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Обновление дипломов и званий через Администрацию судоходства (MORAD).</span></div>
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Полное сопровождение документов без задержек.</span></div>
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Оформление и продление послужных книжек (ПКМ).</span></div>
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Оформление паспорта моряка Бермуды — <strong>500 €</strong>, ориентировочно <strong>14–21 день</strong>. Доставка DHL при необходимости оплачивается отдельно. <a href="./bermuda-seaman-book.html" class="text-[#a3c098] underline underline-offset-4 hover:text-white">Бермудский паспорт моряка: условия оформления →</a></span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Подбор курсов и консультации по сертификатам профильных тренинг-центров.</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Сопровождение подготовки заявлений на подтверждение и обновление украинских морских дипломов через предусмотренные официальные процедуры.</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Проверка комплекта документов и сопровождение на согласованных этапах.</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Консультации по оформлению и продлению послужных книжек (ПКМ).</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Бермудская книжка моряка (Discharge Book) и ID Card — сопровождение по предварительной оценке права на оформление. Ориентир стоимости услуги <strong>500 €</strong>; итоговую стоимость, сборы, доставку и сроки уточняем до оплаты. <a href="./bermuda-seaman-book.html" class="text-[#a3c098] underline underline-offset-4 hover:text-white">Бермудский паспорт моряка: условия оформления →</a></span></div>
                     </div>
                 </div>
 
                 <div x-show="activeTab === 'tests'" class="space-y-6" x-cloak>
                     <h3 class="text-xl font-bold text-white flex items-center gap-3"><i data-lucide="award" class="text-[#9eb598]"></i> Тестирование и Подготовка</h3>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Подготовка и помощь в сдаче компьютерных тестов: CES, MARLINS и др.</span></div>
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Гарантия положительного результата по проверенным методикам.</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Подготовка к самостоятельному прохождению компьютерных тестов: CES, MARLINS и др.</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Разбор типовых заданий, тренировочные тесты и индивидуальный план подготовки. Итог зависит от знаний и самостоятельной сдачи.</span></div>
                         <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Оценка уровня английского языка и профильных дисциплин.</span></div>
                         <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Консультации действующих инструкторов и капитанов.</span></div>
                     </div>
@@ -290,8 +287,8 @@
                 <div x-show="activeTab === 'job'" class="space-y-6" x-cloak>
                     <h3 class="text-xl font-bold text-white flex items-center gap-3"><i data-lucide="briefcase" class="text-[#9eb598]"></i> Трудоустройство</h3>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Содействие в поиске первого или высокооплачиваемого контракта.</span></div>
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Постановка на учет в ведущих крюингах Украины и Европы.</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Помощь с поиском подходящих вакансий и подготовкой к переговорам с работодателями.</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Консультации по взаимодействию с крюинговыми агентствами Украины и Европы.</span></div>
                         <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Грамотное составление резюме (CV) под судовладельцев.</span></div>
                         <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Подготовка к прохождению собеседования на английском языке.</span></div>
                     </div>
@@ -300,15 +297,15 @@
                 <div x-show="activeTab === 'health'" class="space-y-6" x-cloak>
                     <h3 class="text-xl font-bold text-white flex items-center gap-3"><i data-lucide="heart-pulse" class="text-[#9eb598]"></i> Здоровье и Логистика</h3>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Организация быстрого прохождения морских медкомиссий (Украина, Румыния, Польша).</span></div>
-                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Получение сертификатов, одобренных международными флагами (P&I club).</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Помощь с записью на морские медкомиссии (Украина, Румыния, Польша).</span></div>
+                        <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Уточнение требований работодателя и флага к медосмотру. Заключение выдаёт медицинское учреждение по результатам обследования.</span></div>
                         <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Экспресс-доставка оригиналов документов по всей Европе 🇪🇺.</span></div>
                         <div class="p-4 bg-[#310c14]/40 rounded-xl border border-[#461722] flex gap-3"><i data-lucide="check-circle-2" class="text-[#8da388] shrink-0 mt-0.5 w-5 h-5"></i><span>Полная логистическая поддержка на всех этапах оформления.</span></div>
                     </div>
                 </div>
 
                 <div class="mt-8 pt-8 border-t border-[#461722]/50 flex flex-col sm:flex-row items-center justify-between gap-4">
-                    <p class="text-xs text-gray-400 text-center sm:text-left">* Все услуги соответствуют актуальному законодательству.</p>
+                    <p class="text-xs text-gray-400 text-center sm:text-left">Crew Docs — независимый сервис сопровождения, не государственный орган и не орган сертификации. Решения о выдаче документов, результатах тестов, медосмотра и трудоустройстве принимают соответствующие организации.</p>
                     <button @click="scrollTo('contact')" class="w-full sm:w-auto px-6 py-3 bg-[#4d614a] hover:bg-[#5d755a] text-white text-sm font-semibold rounded-xl flex items-center justify-center gap-2 cursor-pointer">
                         <span>Заказать консультацию</span><i data-lucide="chevron-right" class="w-4 h-4"></i>
                     </button>
@@ -325,7 +322,7 @@
                     <div class="text-center space-y-3">
                         <span class="text-[#8da388] text-xs sm:text-sm tracking-widest uppercase font-bold">Быстрая связь</span>
                         <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Разберем вашу ситуацию прямо сейчас</h2>
-                        <p class="text-gray-300 text-sm max-w-xl mx-auto font-light">Оставьте заявку. Мы свяжемся с вами в течение 15 минут, составим план действий и рассчитаем стоимость.</p>
+                        <p class="text-gray-300 text-sm max-w-xl mx-auto font-light">Оставьте заявку. Свяжемся с вами, уточним задачу и предложим план действий и стоимость.</p>
                     </div>
 
                     <form @submit.prevent="submitForm()" class="space-y-6 max-w-2xl mx-auto">
@@ -344,13 +341,14 @@
                             <select x-model="formData.service" class="w-full bg-[#1b0307] border border-[#521c27] focus:border-[#8da388] rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:ring-1 focus:ring-[#8da388] cursor-pointer">
                                 <option value="Дипломирование">Дипломирование (Сертификаты, Дипломы MORAD, Послужные книжки)</option>
                                 <option value="Паспорт моряка Бермуды">Оформление паспорта моряка Бермуды</option>
-                                <option value="Тесты">Помощь в тестировании (CES, Marlins и др.)</option>
+                                <option value="Тесты">Подготовка к тестированию (CES, Marlins и др.)</option>
                                 <option value="Медкомиссия">Морская медкомиссия (Украина / ЕС)</option>
                                 <option value="Трудоустройство">Трудоустройство (Постановка на учет, Продвижение)</option>
                                 <option value="Другое">Другое (Консультация по нестандартной ситуации)</option>
                             </select>
                         </div>
                         
+                        <label class="flex items-start gap-3 text-sm text-gray-300"><input type="checkbox" required class="mt-1 shrink-0"/><span>Я ознакомился с <a href="./privacy.html" class="underline text-[#c9e2be]">политикой конфиденциальности</a> и согласен на обработку данных для ответа на заявку. <a href="./terms.html" class="underline text-[#c9e2be]">Условия услуг</a>.</span></label>
                         <button type="submit" :disabled="isSending" class="w-full py-4 bg-gradient-to-r from-[#4d614a] to-[#3a4938] hover:from-[#5d755a] hover:to-[#465943] text-white font-bold rounded-xl shadow-lg flex items-center justify-center gap-3 text-base cursor-pointer disabled:opacity-50">
                             <i data-lucide="send" class="w-5 h-5" x-show="!isSending"></i>
                             <span x-show="!isSending">Отправить заявку</span>
@@ -372,7 +370,7 @@
                         </div>
                         <div><span class="block text-base font-bold text-white tracking-wider">CREW & DOCS</span><span class="block text-[10px] tracking-widest text-[#8da388] uppercase font-semibold">Solution</span></div>
                     </div>
-                    <p class="text-sm font-light leading-relaxed">Оформление морских документов «под ключ», дипломирование в Администрации Судоходства Украины, легитимные тренинг-центры.</p>
+                    <p class="text-sm font-light leading-relaxed">Независимое сопровождение моряков: документы, подготовка, медицинская логистика и карьерные консультации.</p>
                 </div>
 
                 <div class="space-y-4">
@@ -406,7 +404,7 @@
 
             <div class="pt-8 border-t border-[#1e070c] flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
                 <p>© 2026 CREW & DOCS SOLUTION. Все права защищены.</p>
-                <p>Проверка легитимности через официальный Государственный реестр Украины в системе MORAD.</p>
+                <p><a href="./privacy.html" class="underline hover:text-white">Конфиденциальность</a> · <a href="./terms.html" class="underline hover:text-white">Условия услуг</a> · <button type="button" onclick="window.crewConsentOpen()" class="underline hover:text-white cursor-pointer">Настройки аналитики</button></p>
             </div>
         </div>
     </footer>
@@ -419,7 +417,7 @@
             <div class="space-y-2">
                 <h3 class="text-xl sm:text-2xl font-bold text-white">Заявка принята!</h3>
                 <p class="text-sm text-gray-300">Благодарим вас, <strong class="text-white" x-text="formData.name"></strong>. Мы получили ваш запрос.</p>
-                <p class="text-xs text-gray-400 pt-2">Специалист свяжется с вами по номеру <strong class="text-white" x-text="formData.phone"></strong> в течение 15 минут.</p>
+                <p class="text-xs text-gray-400 pt-2">Специалист свяжется с вами по номеру <strong class="text-white" x-text="formData.phone"></strong>.</p>
             </div>
             <div class="flex flex-col space-y-2">
                 <a href="https://t.me/my_crewdocs" target="_blank" class="w-full py-2.5 bg-[#1c8ba6]/80 hover:bg-[#1c8ba6] text-white text-xs sm:text-sm font-semibold rounded-lg flex items-center justify-center gap-2">
